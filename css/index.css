@@ -55,9 +55,17 @@ body {
 }
 html {
 	overflow-y: scroll;
+	background-image: url("/assets/elysia.jpg");
+	background-size: cover;
+	height: 100%;
+	background-position-x: 238px;
+	background-attachment: fixed;
 }
 body {
 	max-width: 40em;
+	position:absolute;
+	min-height: 100%;
+	width: 475px;
 }
 
 /* https://www.a11yproject.com/posts/how-to-hide-content/ */

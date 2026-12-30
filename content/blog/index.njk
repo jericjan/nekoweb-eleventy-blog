@@ -1,11 +1,13 @@
 ---js
 const eleventyNavigation = {
-	key: "Home",
+	key: "Index",
 	order: 1
 };
 
 const numberOfLatestPostsToShow = 3;
 ---
+<p>Hi, welcome to my blog??</p>
+<p>Click <a href="/">here</a> to go back Home</p>
 {% set postsCount = collections.posts | length %}
 {% set latestPostsCount = postsCount | min(numberOfLatestPostsToShow) %}
 <h1>Latest {{ latestPostsCount }} Post{% if latestPostsCount != 1 %}s{% endif %}</h1>
