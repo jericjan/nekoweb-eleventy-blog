@@ -31,7 +31,7 @@
 		--text-color-link-active: #6969f7;
 		--text-color-link-visited: #a6a6f8;
 
-		--background-color: hsl(255.76deg 34.38% 12.55%);
+		--background-color: hsl(256deg 34% 13% / 95%);
 	}
 }
 
@@ -62,10 +62,10 @@ html {
 	background-attachment: fixed;
 }
 body {
-	max-width: 40em;
 	position:absolute;
 	min-height: 100%;
 	max-width: 650px;
+	width: 100%;
 }
 
 /* https://www.a11yproject.com/posts/how-to-hide-content/ */
