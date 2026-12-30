@@ -11,6 +11,9 @@ importers:
       '@zachleat/heading-anchors':
         specifier: ^1.1.0
         version: 1.1.0
+      markdown-it-attrs:
+        specifier: ^5.0.1
+        version: 5.0.1(markdown-it@14.4.1)
     devDependencies:
       '@11ty/eleventy':
         specifier: ^3.1.8
@@ -579,6 +582,12 @@ packages:
   luxon@3.7.2:
     resolution: {integrity: sha512-vtEhXh/gNjI9Yg1u4jX/0YVPMvxzHuGgCm6tC5kZyb08yjGWGnqAjGJvcXbqQR2P3MyMEFnRbpcdFS6PBcLqew==}
     engines: {node: '>=12'}
+
+  markdown-it-attrs@5.0.1:
+    resolution: {integrity: sha512-dTP49/FLERwbgqmfIG5LwnC99qecIJYalKQbl3pY+7Hajk+Z+cazeEZaKwofpM9KFxvfRVF0UN9GYxKKAakfNg==}
+    engines: {node: '>=6'}
+    peerDependencies:
+      markdown-it: '>= 9.0.0'
 
   markdown-it@14.4.1:
     resolution: {integrity: sha512-KFqjOFGluW/tQMBPHE5zlbnroHGUZ0Rfy/tClt+V6o9/j/vxGfFs3pSaNb7RlLeinYRtSeFYBqjSN43G7fsclQ==}
@@ -1309,6 +1318,10 @@ snapshots:
   list-to-array@1.1.0: {}
 
   luxon@3.7.2: {}
+
+  markdown-it-attrs@5.0.1(markdown-it@14.4.1):
+    dependencies:
+      markdown-it: 14.4.1
 
   markdown-it@14.4.1:
     dependencies:

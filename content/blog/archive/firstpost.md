@@ -7,7 +7,7 @@ tags: ssg,coding,ego death,meditation
 ---
 Time for my very first proper blog post. Trying out this static site generator called **Eleventy**. I previously used Hugo, and honestly, didn't really have any issues with it. I think I just didn't like the idea that themes needed to be submodules? I mean I guess it's not "needed" cuz you can just paste them in straight up. I know what it is. I just didn't like how long those submodules took to pull from GitHub. Every time I create a Hugo site, most of my time would just be the submodule cloning part.
 
-Anyway, how'd I get to Eleventy? Actually, I found out about electric-tenshi's [site](https://electric-tenshi.nekoweb.org/) (absolutely awesome btw), and saw that their blog was generated using Eleventy. So I thought: What the heck, why not? So here I am, and to my surprise, the official starter template is honestly pretty solid as a, well, starter. Hugo had some minimal themes as well, but something about this spoke to me.
+Anyway, how'd I get to Eleventy? Actually, I found out about tiramisu's [site](https://electric-tenshi.nekoweb.org/) (absolutely awesome btw), and saw that their blog was generated using Eleventy. So I thought: What the heck, why not? So here I am, and to my surprise, the official starter template is honestly pretty solid as a, well, starter. Hugo had some minimal themes as well, but something about this spoke to me.
 
 ## EGO DEATH JUMPSCARE!
 

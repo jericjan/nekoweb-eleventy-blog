@@ -6,8 +6,16 @@ const eleventyNavigation = {
 
 const numberOfLatestPostsToShow = 3;
 ---
-<p>Hi, welcome to my blog??</p>
-<p>Click <a href="/">here</a> to go back Home</p>
+
+{% renderTemplate "md" %}
+![](/assets/ely-banner.gif){#blog-banner}
+
+Hi, welcome to my blog?? I'll just talk about random stuff here.
+
+This blog theme is partly inspired by kermit/tiramisu's [blog](https://electric-tenshi.nekoweb.org/blog/). Mostly the whole "blog on left, background image on right" thing. Although, I'm sure they weren't the first one to come up with that style. Still pretty cool that I had to implement it myself.
+
+Click [here](/) to go back Home.
+{% endrenderTemplate %}
 {% set postsCount = collections.posts | length %}
 {% set latestPostsCount = postsCount | min(numberOfLatestPostsToShow) %}
 <h1>Latest {{ latestPostsCount }} Post{% if latestPostsCount != 1 %}s{% endif %}</h1>

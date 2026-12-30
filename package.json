@@ -42,6 +42,7 @@
 		"zod": "^4.6.7"
 	},
 	"dependencies": {
-		"@zachleat/heading-anchors": "^1.1.0"
+		"@zachleat/heading-anchors": "^1.1.0",
+		"markdown-it-attrs": "^5.0.1"
 	}
 }
